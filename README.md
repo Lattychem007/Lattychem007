@@ -1,6 +1,7 @@
 ### 👋 Hi, I'm Kareem Abdullateef Ojo
 
-**Validation Engineer · Process Engineer · Data Scientist**  Bridging pharmaceutical manufacturing, computer system validation, and data science.
+**Validation Engineer · Process Engineer · Data Scientist**  
+Bridging pharmaceutical manufacturing, computer system validation, and data science.
 
 - 🎓 BSc in Chemical Engineering; currently an MSc in Chemical & Pharmaceutical Engineering at **TU Graz**.
 - 🏭 ~3 years in GMP pharmaceutical manufacturing (oral solid dosage) — in-process QA, process validation (PPQ), equipment qualification (IQ/OQ/PQ) and change control.
